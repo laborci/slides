@@ -30,9 +30,10 @@ Egy euró legutóbb {{arfolyam: last(HUF)}} forint volt.
 
 ```marks image
 line text:95% line:70% 27.6,1 -[lucsia]-> 42.8,38
-dot:sw text:65% line:135% 65.7,20.9 Jayson füle
-text 16.8,22.9 Text
 mark violet text:50% 77.3,28.8 19.2x19.2 ez egy szövegdoboz, ha jól sejtem
+dot:se line:180% 37.1,43.9 lúcsia füle
+@reveal
+dot:sw text:65% line:135% 65.7,20.9 Jayson füle
 ```
 
 
