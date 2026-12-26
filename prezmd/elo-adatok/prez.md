@@ -26,7 +26,14 @@ honap,bolt,bevetel,koltseg
 Egy euró legutóbb {{arfolyam: last(HUF)}} forint volt.
 ---
 
-![](images/image.webp)
+![marks:image](images/image.webp)
+
+```marks image
+line text:95% line:70% 27.6,1 -[lucsia]-> 42.8,38
+dot 66,13.8 1
+text 16.8,22.9 Text
+mark violet text:50% 34.8,37 19.2x19.2 ez egy szövegdoboz, ha jól sejtem
+```
 
 
 ---
