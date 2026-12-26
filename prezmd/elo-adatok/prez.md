@@ -1,0 +1,115 @@
+---
+title: Élő adatok
+theme: zinc orange
+colors: amber violet emerald
+---
+
+![data:rengesek:5min](https://earthquake.usgs.gov/earthquakes/feed/v1.0/summary/4.5_week.csv)
+![data:idojaras:15min](https://api.open-meteo.com/v1/forecast?latitude=47.5&longitude=19.04&daily=temperature_2m_max,temperature_2m_min&timezone=auto#daily)
+![data:arfolyam:1h](https://api.frankfurter.dev/v1/2026-01-01..?base=EUR&symbols=HUF#rates)
+![data:elettartam](https://ourworldindata.org/grapher/life-expectancy.csv?csvType=filtered&country=HUN~AUT~JPN)
+
+~~~csv eladas
+honap,bolt,bevetel,koltseg
+2026-01,Pécs,120,80
+2026-01,Győr,95,70
+2026-02,Pécs,140,85
+2026-02,Győr,90,72
+2026-03,Pécs,165,90
+2026-03,Győr,130,78
+~~~
+
+@center-center
+
+# Ezek az adatok _élnek_
+
+Egy euró legutóbb {{arfolyam: last(HUF)}} forint volt.
+
+---
+
+# A hét legnagyobb földrengései
+
+~~~table
+data: rengesek
+columns: place as Hely, mag as Erősség, time as Mikor
+sort: -mag
+top: 5
+~~~
+
+@note
+A lista 5 percenként frissül.
+
+---
+
+# Milyen idő lesz Budapesten?
+
+~~~chart
+data: idojaras
+x: time
+y: temperature_2m_max as Nappal, temperature_2m_min as Éjjel
+~~~
+
+---
+
+# Az euró idén
+
+A legolcsóbb {{arfolyam: min(HUF)}}, a legdrágább {{arfolyam: max(HUF)}} forint volt.
+
+~~~chart
+data: arfolyam
+x: key
+y: HUF
+~~~
+
+---
+
+# Meddig élünk?
+
+~~~chart
+data: elettartam
+x: Year
+y: Life expectancy
+color: Entity
+where: Year >= 1950
+~~~
+
+---
+
+# Egy adat, két nézet
+
+Összesen {{eladas: sum(bevetel)}} ezer forint.
+
+~~~table
+data: eladas
+x: bolt as Bolt
+y: sum(bevetel) as Bevétel, sum(koltseg) as Költség
+~~~
+
+***
+
+~~~chart
+data: eladas
+x: honap
+y: sum(bevetel) as Bevétel
+color: bolt
+type: bar
+~~~
+
+---
+
+# Csak az utolsó két sor
+
+~~~table
+data: eladas
+columns: honap as Hónap, bolt as Bolt, bevetel as Bevétel
+rows: last 2
+~~~
+
+---
+
+# Források
+
+- Földrengések: [USGS](https://earthquake.usgs.gov)
+- Időjárás: [Open-Meteo](https://open-meteo.com)
+- Árfolyam: [Frankfurter](https://frankfurter.dev)
+- Élettartam: [Our World in Data](https://ourworldindata.org/life-expectancy)
