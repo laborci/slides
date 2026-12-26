@@ -29,8 +29,8 @@ Egy euró legutóbb {{arfolyam: last(HUF)}} forint volt.
 ![marks:image](images/image.webp)
 
 ```marks image
-line text:95% line:70% 27.6,1 -[lucsia]-> 42.8,38
-mark violet text:50% 77.3,28.8 19.2x19.2 ez egy szövegdoboz, ha jól sejtem
+line pink text:70% line:70% 36.1,10.3 ..[feje]..> 42.8,38 Lúcsia
+mark violet text:50% 77.3,28.8 19.2x19.2 ez egy szövegdoboz, amibe szöveget lehet rakni, akár sokat is, és akkor ahhoz igazodik
 @reveal
 dot:sw violet text:80% line:135% 65.7,20.9 Jayson füle
 @reveal
