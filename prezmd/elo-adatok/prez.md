@@ -24,6 +24,10 @@ honap,bolt,bevetel,koltseg
 # Ezek az adatok _élnek_
 
 Egy euró legutóbb {{arfolyam: last(HUF)}} forint volt.
+---
+
+![](images/image.webp)
+
 
 ---
 
