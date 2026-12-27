@@ -7,48 +7,11 @@ colors: amber violet emerald
 ![data:rengesek:5min](https://earthquake.usgs.gov/earthquakes/feed/v1.0/summary/4.5_week.csv)
 ![data:idojaras:15min](https://api.open-meteo.com/v1/forecast?latitude=47.5&longitude=19.04&daily=temperature_2m_max,temperature_2m_min&timezone=auto#daily)
 ![data:arfolyam:1h](https://api.frankfurter.dev/v1/2026-01-01..?base=EUR&symbols=HUF#rates)
-![data:latogatok:1min](https://docs.google.com/spreadsheets/d/1V5zkmtjZ9p9mZIP1yXKrnAs7wBQ6-CUKZvwEsw0jAHw/edit)
+![data:latogatok:1min](https://docs.google.com/spreadsheets/d/1V5zkmtjZ9p9mZIP1yXKrnAs7wBQ6-CUKZvwEsw0jAHw/edit#gid=1629687412)
+![data:energia:1min](https://docs.google.com/spreadsheets/d/1V5zkmtjZ9p9mZIP1yXKrnAs7wBQ6-CUKZvwEsw0jAHw/edit#gid=101)
+![data:kave:1min](https://docs.google.com/spreadsheets/d/1V5zkmtjZ9p9mZIP1yXKrnAs7wBQ6-CUKZvwEsw0jAHw/edit#gid=102)
+![data:eladas:1min](https://docs.google.com/spreadsheets/d/1V5zkmtjZ9p9mZIP1yXKrnAs7wBQ6-CUKZvwEsw0jAHw/edit#gid=103)
 ![data:elettartam](https://ourworldindata.org/grapher/life-expectancy.csv?csvType=filtered&country=HUN~AUT~JPN)
-
-~~~csv energia
-ev,forras,twh
-2018,Atom,16
-2018,Gáz,8
-2018,Nap,1
-2020,Atom,16
-2020,Gáz,9
-2020,Nap,3
-2022,Atom,16
-2022,Gáz,9
-2022,Nap,5
-2024,Atom,16
-2024,Gáz,7
-2024,Nap,9
-~~~
-
-~~~csv kave
-szempont,fajta,pont
-Savasság,Etióp,9
-Savasság,Brazil,4
-Testesség,Etióp,5
-Testesség,Brazil,8
-Édesség,Etióp,7
-Édesség,Brazil,7
-Keserűség,Etióp,3
-Keserűség,Brazil,6
-Illat,Etióp,9
-Illat,Brazil,6
-~~~
-
-~~~csv eladas
-honap,bolt,bevetel,koltseg
-2026-01,Pécs,120,80
-2026-01,Győr,95,70
-2026-02,Pécs,140,85
-2026-02,Győr,90,72
-2026-03,Pécs,165,90
-2026-03,Győr,130,78
-~~~
 
 @center-center
 
