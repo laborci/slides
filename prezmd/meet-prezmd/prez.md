@@ -374,7 +374,7 @@ ___
 [[https://www.desmos.com/calculator/zukjgk9iry]]
 
 @note
-The address is enough, between double square brackets. It is a live graph: move the sliders.
+The address is enough, between double square brackets. It is a live graph: you can drag it and zoom in.
 
 ---
 
