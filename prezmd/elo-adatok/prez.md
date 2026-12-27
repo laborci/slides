@@ -295,3 +295,10 @@ rows: last 2
 - Időjárás: [Open-Meteo](https://open-meteo.com)
 - Árfolyam: [Frankfurter](https://frankfurter.dev)
 - Élettartam: [Our World in Data](https://ourworldindata.org/life-expectancy)
+
+---
+
+[[https://youtu.be/RwtO04EXgUE]]
+
+@note
+Videó a telefonos vezérlés kipróbálásához.
