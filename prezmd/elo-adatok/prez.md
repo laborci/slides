@@ -9,6 +9,65 @@ colors: amber violet emerald
 ![data:arfolyam:1h](https://api.frankfurter.dev/v1/2026-01-01..?base=EUR&symbols=HUF#rates)
 ![data:elettartam](https://ourworldindata.org/grapher/life-expectancy.csv?csvType=filtered&country=HUN~AUT~JPN)
 
+~~~csv latogatok
+nap,ora,fo
+Hétfő,9,18
+Hétfő,11,42
+Hétfő,13,30
+Hétfő,15,51
+Hétfő,17,24
+Kedd,9,22
+Kedd,11,47
+Kedd,13,28
+Kedd,15,55
+Kedd,17,31
+Szerda,9,20
+Szerda,11,39
+Szerda,13,33
+Szerda,15,58
+Szerda,17,27
+Csütörtök,9,16
+Csütörtök,11,44
+Csütörtök,13,29
+Csütörtök,15,49
+Csütörtök,17,35
+Péntek,9,25
+Péntek,11,36
+Péntek,13,17
+Péntek,15,12
+Péntek,17,6
+~~~
+
+~~~csv energia
+ev,forras,twh
+2018,Atom,16
+2018,Gáz,8
+2018,Nap,1
+2020,Atom,16
+2020,Gáz,9
+2020,Nap,3
+2022,Atom,16
+2022,Gáz,9
+2022,Nap,5
+2024,Atom,16
+2024,Gáz,7
+2024,Nap,9
+~~~
+
+~~~csv kave
+szempont,fajta,pont
+Savasság,Etióp,9
+Savasság,Brazil,4
+Testesség,Etióp,5
+Testesség,Brazil,8
+Édesség,Etióp,7
+Édesség,Brazil,7
+Keserűség,Etióp,3
+Keserűség,Brazil,6
+Illat,Etióp,9
+Illat,Brazil,6
+~~~
+
 ~~~csv eladas
 honap,bolt,bevetel,koltseg
 2026-01,Pécs,120,80
@@ -110,6 +169,61 @@ y: sum(bevetel) as Bevétel
 color: bolt
 type: bar
 ~~~
+
+---
+
+# Mikor jönnek a látogatók?
+
+~~~chart
+data: latogatok
+x: ora
+y: nap
+value: fo as Látogató
+type: heatmap
+~~~
+
+---
+
+# Két kávé, öt szempont
+
+- Az etióp savas és illatos
+- A brazil testes
+- Édesben egyformák
+
+***
+
+~~~chart
+data: kave
+x: szempont
+y: pont
+color: fajta
+type: radar
+~~~
+
+---
+
+# Miből lesz az áram?
+
+~~~chart
+data: energia
+x: ev
+y: twh as TWh
+color: forras
+type: area
+~~~
+
+***
+
+~~~chart
+data: energia
+x: ev
+y: twh as TWh
+color: forras
+type: stack
+~~~
+
+@note
+Bal oldalt a változás, jobb oldalt évenként az összeg. Mintaadatok.
 
 ---
 
