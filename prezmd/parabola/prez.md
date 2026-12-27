@@ -16,9 +16,9 @@ Kérdezd meg, hol láttak már ilyen ívet.
 
 ---
 
-# Na: Mi az a parabola?
+# Mi az a parabola?
 
-- Ezt a **dián** írtam, ő
+- Minden másodfokú függvény **grafikonja**
 - Van egy *csúcspontja*
 - Szimmetrikus
 
